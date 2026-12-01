@@ -1,0 +1,6 @@
+mss
+opencv-python
+numpy
+soundcard
+imageio-ffmpeg
+pyinstaller
