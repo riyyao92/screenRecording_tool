@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 截图 & 录屏工具
 
 一个 Windows 桌面小工具，支持：
@@ -23,3 +24,7 @@ pyinstaller -F -w --name ScreenTool --collect-all soundcard --collect-all imagei
 ## 运行环境
 
 Windows 10/11，Python 3.9+。
+=======
+# screenRecording_tool
+Screenshots and Screen Recording
+>>>>>>> 82c7c7c9b0b8f5c29a3fbc56b0416d103b0b2a23
