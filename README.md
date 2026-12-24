@@ -1,29 +1,29 @@
 <<<<<<< HEAD
-# ½ØÍ¼ & Â¼ÆÁ¹¤¾ß
+# æˆªå›¾ & å½•å±å·¥å…·
 
-Ò»¸ö Windows ×ÀÃæÐ¡¹¤¾ß£¬Ö§³Ö£º
+ä¸€ä¸ª Windows æ¡Œé¢å°å·¥å…·ï¼Œæ”¯æŒï¼š
 
-- È«ÆÁ / Ö¸¶¨´°¿Ú / ¿òÑ¡ÇøÓò½ØÍ¼
-- Â¼ÖÆÆÁÄ»¡¢Ö¸¶¨´°¿Ú»ò¿òÑ¡ÇøÓò
-- Â¼ÖÆÏµÍ³ÉùÒôºÍ/»òÂó¿Ë·ç
-- µ¼³ö 720p »ò 1080p µÄ MP4 ÊÓÆµ
+- å…¨å± / æŒ‡å®šçª—å£ / æ¡†é€‰åŒºåŸŸæˆªå›¾
+- å½•åˆ¶å±å¹•ã€æŒ‡å®šçª—å£æˆ–æ¡†é€‰åŒºåŸŸ
+- å½•åˆ¶ç³»ç»Ÿå£°éŸ³å’Œ/æˆ–éº¦å…‹é£Ž
+- å¯¼å‡º 720p æˆ– 1080p çš„ MP4 è§†é¢‘
 
-## °²×°ÓëÔËÐÐ
+## å®‰è£…ä¸Žè¿è¡Œ
 
 ```bash
 pip install -r requirements.txt
-python screen_tool.py
+python screenRecording_tool.py
 ```
 
-## ´ò°üÎª exe
+## æ‰“åŒ…ä¸º exe
 
 ```bash
-pyinstaller -F -w --name ScreenTool --collect-all soundcard --collect-all imageio_ffmpeg screen_tool.py
+pyinstaller -F -w --name ScreenTool --collect-all soundcard --collect-all imageio_ffmpeg screenRecording_tool.py
 ```
 
-## ÔËÐÐ»·¾³
+## è¿è¡ŒçŽ¯å¢ƒ
 
-Windows 10/11£¬Python 3.9+¡£
+Windows 10/11ï¼ŒPython 3.9+ã€‚
 =======
 # screenRecording_tool
 Screenshots and Screen Recording
